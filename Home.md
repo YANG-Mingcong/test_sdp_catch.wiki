@@ -10,6 +10,6 @@ This project for testing sdp catch.
 3. SDP manually add
 4. SDP info format.
 
-*Advanced Functions
+* Advanced Functions
 1. Simple GUI
 2. Change Network Interface
