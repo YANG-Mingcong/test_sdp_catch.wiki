@@ -6,7 +6,7 @@ This project for testing sdp catch.
 
 ## Basic Functions
 1. ~~SAP catch rawSDP~~[Done]
-2. SDP list create, and auto-add, auto-remove
+2. ~~SDP list create, and auto-add, auto-remove~~[Done]
 3. SDP manually add
 4. SDP info format.
 
